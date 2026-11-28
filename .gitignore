@@ -1,0 +1,5 @@
+# Nothing of the game is ever kept here except the executables you upload to
+# your own private copy.
+*.iso
+*.nro
+*.zip
